@@ -17,14 +17,18 @@
 (function () {
     'use strict';
 
-    /* HALF PRICE, live 12 Oct 2026. Code Padel-Logan-50, 50% off court hire,
-       one booking per person, delivered by Klaviyo flow VRTrh6.
+    /* HALF PRICE, ran 12 Oct to 16 Nov 2026. Code Padel-Logan-50, 50% off court
+       hire, one booking per person, delivered by Klaviyo flow VRTrh6.
 
-       There is NO end date, so unlike the last offer nothing switches this off
-       by itself. When it finishes, set OFFER_LIVE to false here AND put flow
-       VRTrh6 back to draft, or the site keeps promising a code the emails stop
-       sending. */
-    var OFFER_LIVE = true;
+       WITHDRAWN 16 Nov 2026 at the club's request. Flow VRTrh6 was put back to
+       draft in the same change, so the site is not promising a code the emails
+       no longer send. The bar and pop-up code below is left intact rather than
+       deleted: the club is considering a monthly membership draw in its place,
+       and that would reuse the same furniture.
+
+       If anything here goes live again, flip OFFER_LIVE and set the flow live
+       together, never one without the other. */
+    var OFFER_LIVE = false;
     if (!OFFER_LIVE) return;
 
     var COMPANY  = 'Ycnj4g';
