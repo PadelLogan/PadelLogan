@@ -193,12 +193,19 @@ nav.scrolled { background: rgba(15,59,89,0.97); padding: 1rem 2.5rem; border-bot
 
 /* ── FOOTER ── */
 footer { background: var(--mgc-black); border-top: 1px solid var(--border-light); padding: 3rem 2.5rem 2rem; color: var(--cream); }
-.footer-row { max-width: 1140px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; }
+.footer-row { max-width: 1140px; margin: 0 auto; display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 2.5rem; }
 .footer-logo { height: 26px; width: auto; display: block; filter: brightness(0) invert(1); opacity: 0.95; }
-.footer-links { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem 2rem; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 2rem 4rem; }
+.footer-col { min-width: 150px; }
+.footer-col-title {
+    font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: rgba(234,241,246,0.42); margin-bottom: 0.9rem; font-weight: 600;
+}
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.15rem; }
 .footer-links a {
     font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase;
     color: rgba(234,241,246,0.85); text-decoration: none; transition: color 0.2s;
+    display: inline-block; padding: 0.3rem 0;
 }
 .footer-links a:hover { color: var(--white); }
 .footer-social { display: flex; gap: 0.6rem; }
@@ -231,6 +238,9 @@ footer { background: var(--mgc-black); border-top: 1px solid var(--border-light)
     body:has(.sticky-cta) { padding-bottom: 4.5rem; }
     footer { padding: 2.5rem 1.5rem 1.5rem; }
     .footer-row { flex-direction: column; align-items: flex-start; }
+    /* Phones: the groups stack in one column; the long labels (Subscribe to
+       Newsletter, Members Terms & Conditions) wrap badly at half width. */
+    .footer-nav { flex-direction: column; gap: 1.6rem; width: 100%; }
 }
 
 /* ── DEFERRED MAP ──
