@@ -140,6 +140,7 @@ PAGES = {
     'terms.html':            [crumbs([HOME, ('Membership Terms', None)])],
     'terms&conditions.html': [crumbs([HOME, ('Court Hire Terms', None)])],
     'welcome.html':          [],
+    'what-is-padel.html':    [crumbs([HOME, ('What Is Padel', None)])],
 }
 
 def block(extra):
