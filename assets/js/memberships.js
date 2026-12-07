@@ -33,7 +33,7 @@
 
     plTrack('Viewed Memberships', { Source: 'Memberships page' });
 
-    /* Which tier they reached for. The founding CTAs carry ?tier= in the
+    /* Which tier they reached for. The annual CTAs carry ?tier= in the
        href, Bronze goes straight out to MATCHi. */
     document.querySelectorAll('a[href*="/join?tier="], a[href*="matchi.se"]').forEach(function (a) {
         a.addEventListener('click', function () {

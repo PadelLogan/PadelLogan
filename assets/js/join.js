@@ -276,7 +276,7 @@
         });
     }
 
-    /* The pro shop needs the application too, because every Founding
+    /* The pro shop needs the application too, because every
        Membership carries unlimited golf at Meadowbrook and they open the golf
        membership at their end. Same payload as the club copy. */
     function sendToProShop(app) {
@@ -402,7 +402,7 @@
         var amount = (app['Membership Category'].match(/\$[\d,]+/) || [''])[0];
         var tierEl = document.getElementById('payTier');
         var amtEl = document.getElementById('payAmount');
-        if (tierEl) tierEl.textContent = 'Founding ' + tierName() + ' Membership';
+        if (tierEl) tierEl.textContent = '' + tierName() + ' Membership';
         if (amtEl) amtEl.textContent = amount;
         btn.textContent = amount ? 'Pay ' + amount + ' Securely' : 'Pay Securely';
 
@@ -487,7 +487,7 @@
                 var payable = showPaymentStep(app);
                 var msg = document.getElementById('joinSuccessMsg');
                 if (msg) {
-                    msg.innerHTML = 'Thanks, we have your Founding Membership application. Your '
+                    msg.innerHTML = 'Thanks, we have your Membership application. Your '
                         + 'reference is <strong>' + appRef + '</strong>. '
                         + (payable
                             ? 'There is one step left.'

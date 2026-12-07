@@ -478,7 +478,7 @@
         .mcard:nth-child(3) { animation-delay: 1.8s; }
         .mcard:nth-child(4) { animation-delay: 2.7s; }
 
-        /* Silver is the one we want people to land on. Brighter edge, a lift,
+        /* Bronze is the one we want people to land on. Brighter edge, a lift,
            and a badge that sits over the top border. */
         .mcard.is-popular {
             border-color: rgba(205,240,255,0.92);
@@ -519,7 +519,7 @@
         }
         .mcard-value strong { font-family: 'Montserrat', sans-serif; font-size: 1.15rem; font-weight: 800; letter-spacing: 0.02em; }
 
-        /* Four across, the golf lockup makes the founding summaries far taller
+        /* Four across, the golf lockup makes the annual summaries far taller
            than Bronze, so the tick lists underneath started up to 88px apart and
            the cards would not scan across. Floor the box so they line up. */
         .mcard-summary { min-height: 14rem; }
