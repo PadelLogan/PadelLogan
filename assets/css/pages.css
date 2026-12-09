@@ -589,3 +589,73 @@
 .sec-navy .tt-none { color: rgba(234,241,246,0.42); }
 /* equal height columns so the bottoms line up whatever the level name length */
 .tt-grid { align-items: stretch; }
+
+/* ============================================================
+   PADEL AND PIZZA — school holiday offer block, book-court page
+   Added 9 Dec 2026.
+
+   Sits above the MATCHi widget on purpose. The widget draws into
+   a shadow root and MATCHi carries no mention of the offer, so
+   this block is the only place a visitor arriving from the ad
+   can read what they were promised and how to claim it. That
+   gap is exactly what sank the Founding Memberships spend.
+
+   Terms are written out in full rather than linked. The club
+   has not loaded redemption conditions into MATCHi, so the
+   page has to carry them.
+
+   House rule: no hyphens, en dashes or em dashes in the copy.
+   ============================================================ */
+.pp-sec {
+    background: var(--cream); color: var(--green-deep);
+    /* the nav is fixed and nothing else on the site sets this, so an
+       anchor link from an ad would otherwise land under the nav bar */
+    scroll-margin-top: 90px;
+}
+.pp-card {
+    background: var(--white);
+    border: 1px solid var(--border-dark);
+    border-top: 4px solid var(--green-court);
+    border-radius: 14px;
+    padding: 1.5rem 1.25rem;
+    box-shadow: 0 10px 30px rgba(15,59,89,0.07);
+}
+.pp-price {
+    display: block;
+    font-size: 2.4rem; font-weight: 900; line-height: 1;
+    color: var(--green-court); letter-spacing: -0.02em;
+    margin: 0 0 0.15rem;
+}
+.pp-price sup { font-size: 0.5em; top: -0.7em; font-weight: 800; }
+.pp-price-sub {
+    display: block; font-size: 0.82rem; font-weight: 600;
+    color: var(--body-grey); margin-bottom: 1.1rem;
+}
+.pp-list { list-style: none; margin: 0 0 1.2rem; padding: 0; }
+.pp-list li {
+    position: relative; padding-left: 1.6rem;
+    margin-bottom: 0.6rem;
+    font-size: 0.95rem; line-height: 1.5; color: var(--green-deep);
+}
+.pp-list li::before {
+    content: ""; position: absolute; left: 0; top: 0.45em;
+    width: 0.62rem; height: 0.34rem;
+    border-left: 2.5px solid var(--green-court);
+    border-bottom: 2.5px solid var(--green-court);
+    transform: rotate(-45deg);
+}
+.pp-terms {
+    margin: 1.2rem 0 0;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-dark);
+    font-size: 0.8rem; line-height: 1.6; color: var(--body-grey);
+}
+.pp-terms strong { color: var(--green-deep); font-weight: 700; }
+.pp-actions { margin-top: 0.3rem; }
+
+@media (min-width: 720px) {
+    .pp-card { padding: 2rem 2.2rem; }
+    .pp-price { font-size: 3rem; }
+    .pp-list { columns: 2; column-gap: 2.2rem; }
+    .pp-list li { break-inside: avoid; }
+}
